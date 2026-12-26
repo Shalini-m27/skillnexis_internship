@@ -1,0 +1,21 @@
+segment,discount_band,sales,profit,margin_pct
+Channel Partners,No Discount,221976.0,166482.0,75.0
+Channel Partners,Low,420973.5,313350.0,74.43
+Channel Partners,Medium,582350.76,425837.76,73.12
+Channel Partners,High,575293.38,411133.38,71.46
+Enterprise,No Discount,1525000.0,61000.0,4.0
+Enterprise,Low,6442215.63,101775.63,1.58
+Enterprise,Medium,5115507.5,-154952.5,-3.03
+Enterprise,High,6528971.25,-622368.75,-9.53
+Government,No Discount,4136728.0,1117223.0,27.01
+Government,Low,16622003.57,4087626.08,24.59
+Government,Medium,15454138.4,3425938.4,22.17
+Government,High,16291390.7,2757385.69,16.93
+Midmarket,No Discount,290550.0,96850.0,33.33
+Midmarket,Low,410392.5,128912.5,31.41
+Midmarket,Medium,735086.18,209601.17,28.51
+Midmarket,High,945854.4,224739.4,23.76
+Small Business,No Discount,1769400.0,294900.0,16.67
+Small Business,Low,10734193.5,1557193.5,14.51
+Small Business,Medium,16893348.0,1673098.0,9.9
+Small Business,High,13030977.0,617977.0,4.74

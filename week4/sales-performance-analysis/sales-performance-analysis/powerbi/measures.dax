@@ -1,0 +1,13 @@
+-- Table name assumed: sales_clean. Create each with Modeling > New measure.
+Total Sales = SUM(sales_clean[sales])
+Total Profit = SUM(sales_clean[profit])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales])
+Units Sold = SUM(sales_clean[units_sold])
+Total Discounts = SUM(sales_clean[discounts])
+Discount Rate % = DIVIDE([Total Discounts], SUM(sales_clean[gross_sales]))
+Loss Amount = CALCULATE([Total Profit], sales_clean[profit] < 0)
+Sales Sep-Dec = CALCULATE([Total Sales], sales_clean[month_number] >= 9)
+Sales Growth Sep-Dec % =
+VAR Sales2013 = CALCULATE([Sales Sep-Dec], REMOVEFILTERS(sales_clean[year], sales_clean[date]), sales_clean[year] = 2013)
+VAR Sales2014 = CALCULATE([Sales Sep-Dec], REMOVEFILTERS(sales_clean[year], sales_clean[date]), sales_clean[year] = 2014)
+RETURN DIVIDE(Sales2014 - Sales2013, Sales2013)
